@@ -3,7 +3,7 @@ module github.com/higebu/rfc-mcp
 go 1.26.1
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.9.0
+	github.com/modelcontextprotocol/go-sdk v1.9.1
 	modernc.org/sqlite v1.64.0
 )
 
