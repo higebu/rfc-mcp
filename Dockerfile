@@ -1,5 +1,5 @@
 # 1) Build the static binary.
-FROM golang:1.27-bookworm@sha256:c86144cee9ad7147914f483dad1b52a6442f6330eb5f092b9647d1719822990c AS go-builder
+FROM golang:1.27-bookworm@sha256:d545147393d9f53226bb60624f0f53a6173493c9d3eb456ec800e15b9152036e AS go-builder
 WORKDIR /app
 COPY go.mod go.sum ./
 RUN go mod download
@@ -13,7 +13,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build \
 #    to restrict to a numeric range for a fast smoke-test image. No LibreOffice
 #    needed here (plain-text parsing only, unlike 3gpp-mcp's .docx pipeline) --
 #    just ca-certificates for the HTTPS fetches to rfc-editor.org.
-FROM golang:1.27-bookworm@sha256:c86144cee9ad7147914f483dad1b52a6442f6330eb5f092b9647d1719822990c AS db-builder
+FROM golang:1.27-bookworm@sha256:d545147393d9f53226bb60624f0f53a6173493c9d3eb456ec800e15b9152036e AS db-builder
 ARG FROM_RFC=
 ARG TO_RFC=
 RUN apt-get update \
