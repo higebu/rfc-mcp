@@ -82,7 +82,7 @@ steps:
         git rev-parse --short=12 HEAD > /workspace/image_tag
 
   - id: build
-    name: gcr.io/cloud-builders/docker@sha256:437b6f5371dbf48293e0c5188fb2fe2a3ac2413359b643dcff6d24c099dc7dc6
+    name: gcr.io/cloud-builders/docker@sha256:0141d23845dcca94e67dad1edc3dab4feed7f880e55d10e5acf93545c5889fb0
     dir: repo
     entrypoint: bash
     args:
@@ -98,7 +98,7 @@ steps:
           .
 
   - id: push
-    name: gcr.io/cloud-builders/docker@sha256:437b6f5371dbf48293e0c5188fb2fe2a3ac2413359b643dcff6d24c099dc7dc6
+    name: gcr.io/cloud-builders/docker@sha256:0141d23845dcca94e67dad1edc3dab4feed7f880e55d10e5acf93545c5889fb0
     entrypoint: bash
     args:
       - -ceu
